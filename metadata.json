@@ -1,0 +1,6 @@
+{
+  "name": "BriefReady",
+  "description": "Enterprise AI requirement intelligence and software project scope engineering platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

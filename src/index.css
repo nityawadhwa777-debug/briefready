@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-canvas: #ffffff;
+    --bg-surface: #fafafa;
+    --bg-lavender-tint: #f5f1ff;
+    --accent-lavender: #a78bfa;
+    --accent-lavender-strong: #7c5dfa;
+    --text-primary: #242333;
+    --text-secondary: #5a5870;
+    --border-subtle: #e7e5f0;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    line-height: 1.6;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Alice', Georgia, serif;
+    text-wrap: balance;
+    color: var(--text-primary);
+  }
+
+  .font-mono-tabular {
+    font-family: 'JetBrains Mono', ui-monospace, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* TipTap rich text brief editor formatting */
+.brief-editor-prose {
+  outline: none;
+  color: #242333;
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+.brief-editor-prose h2 {
+  font-family: 'Alice', Georgia, serif;
+  font-size: 1.35rem;
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid #e7e5f0;
+}
+
+.brief-editor-prose h3 {
+  font-family: 'Alice', Georgia, serif;
+  font-size: 1.1rem;
+  margin-top: 1.25rem;
+  margin-bottom: 0.4rem;
+  color: #242333;
+}
+
+.brief-editor-prose p {
+  margin-bottom: 0.65rem;
+}
+
+.brief-editor-prose ul {
+  list-style-type: disc;
+  padding-left: 1.35rem;
+  margin-bottom: 0.85rem;
+}
+
+.brief-editor-prose li {
+  margin-bottom: 0.3rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
